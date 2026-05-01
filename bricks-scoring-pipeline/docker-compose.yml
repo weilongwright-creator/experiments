@@ -1,0 +1,9 @@
+services:
+  bigquery:
+    image: ghcr.io/goccy/bigquery-emulator:latest
+    platform: linux/amd64
+    ports:
+      - "9050:9050"
+    volumes:
+      - ./mock/seed.yaml:/seed.yaml:ro
+    command: ["--project=sdoh-dev", "--port=9050", "--data-from-yaml=/seed.yaml"]

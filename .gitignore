@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Secrets
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# Claude Code local config
+.claude/
+
+# Editor
+.vscode/
+.idea/
